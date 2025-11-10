@@ -1,20 +1,43 @@
-.resume__container{
-    grid-template-columns: repeat(2,1fr);
-    column-gap: 1.875rem;
+.resume__container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.875rem;
+  align-items: flex-start; /* biar tiap kolom tinggi sesuai konten */
+}
+/* kalau mau judul Experience di kiri dan Education di kanan */
+.resume__header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
 }
 
-.timeline{
-    background-color: var(--container-color);
-    padding: 1.875rem;
-    border-radius: var(--border-radius);
-    position: relative;
-    box-shadow: var(--shadow);
+.timeline {
+  /* background-color: var(--container-color); */
+  padding: 1.875rem;
+  
+  position: relative;
+  /* box-shadow: var(--shadow); */
+  flex: 1 1 45%; /* agar dua kolom sejajar tapi fleksibel tingginya */
+  min-width: 300px; /* biar responsif di layar kecil */
+  height: auto; /* penting: biar tinggi sesuai konten */
 }
+
+.timeline__child{
+    box-shadow: var(--shadow);
+    background-color: var(--container-color); 
+    padding: 1.25rem ;
+    border-radius: 12px;
+}
+
 
 .timeline__item{
     position: relative;
     padding-left: 3.125rem;
-    padding-bottom: 3.125rem;
+    /* padding-bottom: 3.125rem; */
+    padding-bottom: 3.75rem;
+    /* background-color: var(--container-color); */
+    /* background-color: red; */
+    
 }
 
 .timeline__item:last-child{
@@ -62,14 +85,43 @@
         left: 2px;
     }
 
+    .resume__header {
+  display: flex;
+ flex-direction: column;
+}
   }
 
-  @media screen and (max-width:576px){
-    .resume__container{
-      grid-template-columns:1fr;
-    
-    }
+.resume__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Kolom Education dan Experience */
+.resume__column {
+  flex: 1 1 45%;
+  min-width: 320px; /* agar bisa turun otomatis di layar kecil */
+}
+
+.timeline {
+  padding: 1.875rem;
+  position: relative;
+  /* height: auto; */
+}
+
+/* Responsive - layar kecil jadi ke bawah */
+@media screen and (max-width: 1024px) {
+  .resume__container {
+    flex-direction: column;
   }
+
+  .resume__column {
+    flex: 1 1 100%;
+  }
+}
+
 
 
 
