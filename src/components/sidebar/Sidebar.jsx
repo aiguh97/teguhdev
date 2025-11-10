@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import "./sidebar.css";
-import Logo from "../../assets/logo.svg";
+import Logo from "../../assets/logo.png";
 
 const Sidebar = () => {
   const [toggle,showMenu]= useState(false);
@@ -8,7 +8,7 @@ const Sidebar = () => {
     <>
       <aside className={toggle?"aside show-menu":"aside"}>
         <a href="#home" className="nav__link">
-          <img src={Logo} alt="" />
+          <img src={Logo} alt="" style={{ width:45,height:32 }} />
         </a>
         <nav className="nav">
           <div className="nav__menu">
