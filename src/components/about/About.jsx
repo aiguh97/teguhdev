@@ -32,7 +32,10 @@ const About = () => {
               also mobile hibrid using flutter.~ Bringing digital dreams to life.
               
             </p>
-            <a href="#" className="btn">Download CV</a>
+           <a href="/cv-teguh.pdf" target="_blank" rel="noopener noreferrer">
+            Download CV
+          </a>
+
           </div>
           <div className='sill__container'>
 
